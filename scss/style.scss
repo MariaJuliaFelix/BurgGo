@@ -3,13 +3,14 @@
 @use 'banner';
 @use 'sobre';
 @use 'insta';
-@use 'responsivo';
 @use 'rendermenu';
 @use 'loading';
 @use 'modal';
 @use 'informations';
 @use 'cartao';
 @use 'darkmode';
+// precisa ser o último: as media queries sobrescrevem as regras base
+@use 'responsivo';
 
 * {
   margin: 0;
