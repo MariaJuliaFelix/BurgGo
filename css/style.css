@@ -1277,8 +1277,13 @@ html {
   scroll-behavior: smooth;
 }
 
+html,
 body {
   overflow-x: hidden;
+}
+
+.sobre {
+  overflow: hidden;
 }
 
 @media (hover: none) {
@@ -1305,7 +1310,26 @@ body {
 .forma_de_pagamento {
   box-sizing: border-box;
   width: 100%;
-  align-self: center;
+  max-width: none;
+  margin: 25px 0;
+}
+
+.cep-card input {
+  width: 100%;
+}
+.cep-card .cep-group {
+  width: 100%;
+  gap: 10px;
+}
+.cep-card .cep-group > div {
+  flex: 1;
+}
+
+.select-lista,
+.cep-card,
+.endereco_establishment {
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .cartao_countainer {
@@ -1336,6 +1360,9 @@ body {
   .logo img {
     width: 130px;
     height: auto;
+  }
+  .banner {
+    margin-top: 90px;
   }
   .titulo-cardapio {
     margin-top: 3rem;
@@ -1483,7 +1510,7 @@ body {
     display: flex;
   }
   .banner {
-    margin-top: 0;
+    margin-top: 74px;
   }
   .banner img {
     aspect-ratio: 16/10;
@@ -1610,6 +1637,15 @@ body {
   }
   .container-menu {
     grid-template-columns: 1fr;
+  }
+}
+.cep-card .cep-group #cep {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .cep-card .cep-group {
+    align-items: stretch;
   }
 }
 * {
