@@ -14,8 +14,16 @@ html {
   scroll-behavior: smooth;
 }
 
+html,
 body {
   overflow-x: hidden;
+}
+
+// As animações fade-left/fade-right do AOS deslocam os blocos 100px para os lados
+// antes de aparecerem. No celular isso alargava a página e deixava uma faixa
+// em branco à direita (e o overlay do modal não cobria a tela toda).
+.sobre {
+  overflow: hidden;
 }
 
 // O zoom do card só faz sentido com mouse; no toque ele "gruda" no card
@@ -48,7 +56,30 @@ body {
 .forma_de_pagamento {
   box-sizing: border-box;
   width: 100%;
-  align-self: center;
+  max-width: none;
+  margin: 25px 0;
+}
+
+.cep-card {
+  input {
+    width: 100%;
+  }
+
+  .cep-group {
+    width: 100%;
+    gap: 10px;
+
+    > div {
+      flex: 1;
+    }
+  }
+}
+
+.select-lista,
+.cep-card,
+.endereco_establishment {
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .cartao_countainer {
@@ -83,6 +114,11 @@ body {
   .logo img {
     width: 130px;
     height: auto;
+  }
+
+  // o header é fixo: o banner começa abaixo dele para não ficar coberto
+  .banner {
+    margin-top: 90px;
   }
 
   .titulo-cardapio {
@@ -259,7 +295,7 @@ body {
   }
 
   .banner {
-    margin-top: 0;
+    margin-top: 74px;
 
     img {
       aspect-ratio: 16 / 10;
@@ -420,5 +456,16 @@ body {
 
   .container-menu {
     grid-template-columns: 1fr;
+  }
+}
+
+// o campo de CEP tinha width: 150% e vazava do card
+.cep-card .cep-group #cep {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .cep-card .cep-group {
+    align-items: stretch;
   }
 }
