@@ -297,6 +297,9 @@ export function buttonInformations() {
     }
 
     span.onclick = closeModal;
+    span.onkeydown = (e) => {
+        if (e.key === "Enter" || e.key === " ") closeModal();
+    };
     modal.onclick = function (e) {
         if (e.target === modal) closeModal();
     };

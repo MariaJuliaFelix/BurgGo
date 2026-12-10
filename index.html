@@ -39,9 +39,15 @@
 <script src="js/headerHam.js"></script>
     <main>
         <div class="banner">
-            <img  id="banner-img" src="img/banner/banner1.png">
+            <img id="banner-img" src="img/banner/banner1.png" alt="Ofertas do Burg&Go">
+            <div class="banner-dots" aria-label="Escolher banner">
+              <button type="button" class="ativo" aria-label="Banner 1"></button>
+              <button type="button" aria-label="Banner 2"></button>
+              <button type="button" aria-label="Banner 3"></button>
+            </div>
         </div>
         <h1 id="menu" class="titulo-cardapio">Nosso cardápio</h1>
+        <p class="subtitulo-cardapio">Escolha seu lanche, pague com cartão e acompanhe o pedido por aqui mesmo.</p>
 
        <div id="container_menu" class="container-menu"></div>
 
@@ -50,7 +56,7 @@
        </div>
       <div id="meuModal" class="modal">
    <div class="modal-content">
-     <span class="fechar">X</span> 
+     <span class="fechar" role="button" tabindex="0" aria-label="Fechar">&times;</span> 
      <div id="modal-body"></div>   
    </div>
 </div>
@@ -65,21 +71,25 @@
           
             <div class="contact-cards" data-aos="fade-left">
               <div class="card call">
-                <div class="icon"><img src="img/sobre/telefone.svg"></div>
-                <p class="text">Tem alguma duvida?</p>
-                <a href="" class="link">Ligue para nós →</a>
+                <div class="icon"><img src="img/sobre/telefone.svg" alt=""></div>
+                <p class="text">Tem alguma dúvida?</p>
+                <a href="tel:+551234567890" class="link">Ligue para nós</a>
               </div>
 
               <div class="card chat">
-                <div class="icon"><img src="img/sobre/chat.svg"></div>
-                <p class="text">Ficou alguma duvida?</p>
-                <a href="" class="link">Nos envie uma mensagem →</a>
+                <div class="icon"><img src="img/sobre/chat.svg" alt=""></div>
+                <p class="text">Prefere escrever?</p>
+                <a href="#" class="link">Envie uma mensagem</a>
               </div>
             </div>
 
         </div>
-     <div id="insta" class="insta-img"
-     data-aos-anchor-placement="top-bottom" id="insta">
+    <section id="insta" class="insta">
+     <div class="insta-topo">
+       <h2>Siga a gente no Instagram</h2>
+       <a href="#">@burggo</a>
+     </div>
+     <div class="insta-img">
       <div class="image-wrapper">
         <img src="img/insta/img1.png" alt="Imagem 1">
       </div>
@@ -92,23 +102,32 @@
       <div class="image-wrapper">
         <img src="img/insta/img4.png" alt="Imagem 4">
       </div>
-    </div>
+     </div>
+    </section>
 
     </main>
    <footer class="footer">
         <div class="footer-content">
           
+          <img class="footer-logo" src="img/logo.png" alt="Burg&Go">
+
           <nav class="footer-menu">
-            <a href="#">Inicial</a>
-            <a href="#">Sobre</a>
-            <a href="#">Comprar</a>
-            <a href="#">Contato</a>
+            <a href="#banner-img">Início</a>
+            <a href="#menu">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#insta">Contato</a>
           </nav>
       
           <div class="footer-socials">
-            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384005.png" alt="Facebook"></a>
-            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384015.png" alt="Instagram"></a>
-            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt="Twitter"></a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>
+            </a>
           </div>
           
           <p class="footer-credit"> Feito por <strong>Maria Julia Felix</strong></p>
