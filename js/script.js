@@ -2,11 +2,27 @@ const imagens = ["img/banner/banner1.png", "img/banner/banner2.png", "img/banner
 let index = 0;
 
 const bannerImg = document.getElementById("banner-img");
+const bannerDots = document.querySelectorAll(".banner-dots button");
 
-setInterval(() => {
-  index = (index + 1) % imagens.length;
-  bannerImg.src = imagens[index];
-}, 5000); 
+function mostrarBanner(novo) {
+  index = novo;
+  bannerImg.classList.add("trocando");
+  setTimeout(() => {
+    bannerImg.src = imagens[index];
+    bannerImg.classList.remove("trocando");
+  }, 250);
+  bannerDots.forEach((dot, i) => dot.classList.toggle("ativo", i === index));
+}
+
+let timerBanner = setInterval(() => mostrarBanner((index + 1) % imagens.length), 5000);
+
+bannerDots.forEach((dot, i) => {
+  dot.addEventListener("click", () => {
+    clearInterval(timerBanner);
+    mostrarBanner(i);
+    timerBanner = setInterval(() => mostrarBanner((index + 1) % imagens.length), 5000);
+  });
+});
 
 
 let lastScroll = 0;

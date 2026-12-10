@@ -11,6 +11,8 @@
 @use 'darkmode';
 // precisa ser o último: as media queries sobrescrevem as regras base
 @use 'responsivo';
+// refinamento visual: depois do responsivo para ter a palavra final
+@use 'refino';
 
 * {
   margin: 0;
