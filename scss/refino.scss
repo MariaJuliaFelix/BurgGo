@@ -1068,3 +1068,37 @@ body.dark {
     }
   }
 }
+
+// topo do Instagram alinhado às bordas da grade de fotos (4 × 310px + 3 × 14px)
+.insta-topo {
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  max-width: 1282px;
+  margin: 0 auto 1.75rem;
+  text-align: left;
+
+  p {
+    margin: 0.35rem 0 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .insta-topo {
+    max-width: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .insta-topo {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+    margin-bottom: 1.25rem;
+  }
+}
+
+.insta-topo p {
+  max-width: 60ch;
+}
