@@ -2625,6 +2625,35 @@ body.dark .insta-topo .insta-seguir {
   }
 }
 
+.insta-topo {
+  margin-bottom: 2rem;
+}
+
+.insta-topo h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.insta-topo p {
+  margin: 0.4rem 0 1.1rem;
+  font-size: 0.95rem;
+}
+
+.insta-topo .insta-seguir {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .insta-topo h2 {
+    font-size: 1.3rem;
+  }
+  .insta-topo p {
+    font-size: 0.9rem;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
