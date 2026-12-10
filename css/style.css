@@ -2551,6 +2551,80 @@ body.dark .sobre .card .icon img {
   max-width: none;
 }
 
+.insta-topo {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.insta-topo h2 {
+  font-size: 2.6rem;
+}
+
+.insta-topo p {
+  max-width: 42ch;
+  margin: 0.75rem 0 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.insta-topo .insta-seguir {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--marrom);
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: 0 14px 24px -16px rgba(82, 28, 13, 0.8);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.insta-topo .insta-seguir svg {
+  width: 20px;
+  height: 20px;
+  color: var(--laranja-forte);
+}
+
+.insta-topo .insta-seguir:hover {
+  background: var(--creme);
+  transform: translateY(-2px);
+}
+
+.insta {
+  padding-top: 4.5rem;
+}
+
+body.dark .insta-topo p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body.dark .insta-topo .insta-seguir {
+  background: #fff;
+  color: var(--marrom);
+}
+
+@media (max-width: 768px) {
+  .insta-topo {
+    margin-bottom: 1.75rem;
+    padding: 0 8px;
+  }
+  .insta-topo h2 {
+    font-size: 1.75rem;
+  }
+  .insta-topo p {
+    font-size: 0.95rem;
+    margin: 0.5rem 0 1.25rem;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
